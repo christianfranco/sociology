@@ -1,0 +1,90 @@
+site_name: Centro de Estudos de Espiritismo e Análise Interdisciplinar
+site_description: Investigação sociológica, filológica e filosófica sobre o Espiritismo kardecista, marxismo e filosofia antiga
+site_author: CEEIA
+site_url: https://ceeia.github.io/sociology
+repo_url: https://github.com/ceeia/sociology
+repo_name: ceeia/sociology
+
+theme:
+  name: material
+  language: pt
+  palette:
+    - scheme: default
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: Modo escuro
+    - scheme: slate
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: Modo claro
+  font:
+    text: Crimson Pro
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.tooltips
+    - toc.follow
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/ceeia
+  analytics:
+    provider: google
+    property: !ENV GOOGLE_ANALYTICS_KEY
+
+plugins:
+  - search:
+      lang: pt
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.critic
+  - pymdownx.caret
+  - pymdownx.mark
+  - pymdownx.tilde
+  - tables
+  - footnotes
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+      title: Nesta página
+
+nav:
+  - Início: index.md
+  - Espiritismo:
+    - Visão Geral: espiritismo/visao_geral.md
+    - Estudo Aprofundado: espiritismo/estudo_aprofundado.md
+    - Probabilidade da Alma: espiritismo/probabilidade_alma.md
+    - A Falácia da Prova pela Obra: espiritismo/falacia_prova_obra.md
+  - Filologia Kardecista:
+    - Provas da Manipulação FEB: filologia/provas_manipulacao_feb.md
+    - Cotejo das Edições Francesas: filologia/cotejo_perguntas_chave.md
+    - Achados da Tradução FEB: filologia/achados_traducao_feb.md
+    - Comparação das Traduções: filologia/comparacao_traducoes.md
+    - Estado Novo e a FEB (1944): filologia/estado_novo_feb_1944.md
+  - Filosofia:
+    - Estoicismo e o Livro dos Espíritos: filosofia/estoicismo_le.md
+  - Marxismo:
+    - Capitalismo e Espiritismo: marxismo/capitalismo_espiritismo.md
+    - Capitalismo Secular: marxismo/capitalismo_secular.md
+    - Geopolítica: marxismo/guerra_ira_2025.md
+  - Referências:
+    - Bibliografia: referencias/bibliography.md
+    - Glossário: referencias/glossary.md
+    - Linha do Tempo: referencias/history.md
